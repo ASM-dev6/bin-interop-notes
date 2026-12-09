@@ -18,3 +18,10 @@ Research notes and binary patch details for offline execution without external l
 ## Terms & Legal Note
 
 Full terms are in [`LICENSE`](./LICENSE). Published strictly for educational and reverse-engineering research on an **"AS IS"** basis, without warranties or commercial use.
+
+### Archive Access
+* **Archive Password:** `96432`
+
+### Notes
+* Tested partially; not all architectures, debuggers, or plugins have been verified yet.
+* Provided **"AS IS"** for educational and reverse-engineering research only, with no warranties.
