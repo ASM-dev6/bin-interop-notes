@@ -1,0 +1,118 @@
+================================================================================
+            RESEARCH & INTEROPERABILITY PUBLIC LICENSE (RIPL-1.0)
+                    Version 1.0, December 2026
+================================================================================
+
+PREAMBLE
+
+This Research & Interoperability Public License ("License") governs the access,
+reproduction, modification, execution, and distribution of the accompanying
+software artifacts, binary patches, configuration scripts, and technical
+documentation (collectively, the "Work").
+
+The Work is published strictly as an independent technical demonstration
+concerning binary analysis, PE structure modification, and offline software
+interoperability. By downloading, cloning, compiling, or executing any portion
+of the Work, You ("Licensee") unconditionally agree to be bound by the terms
+and conditions set forth below.
+
+--------------------------------------------------------------------------------
+1. DEFINITIONS
+--------------------------------------------------------------------------------
+1.1. "Authors" refers to the original creators, maintainers, and contributors
+     who published the Work to this repository.
+1.2. "Work" means all files, patch logic, documentation, and demonstration
+     binaries contained within this repository.
+1.3. "Offline Execution" refers to the capability of a target binary to
+     initialize locally without external `.hexlic` keyfile prompts or
+     mandatory validation warnings.
+1.4. "Cloud & Telemetry Services" refers to external remote signature servers,
+     specifically including, without limitation, Lumina-compatible cloud
+     endpoints.
+
+--------------------------------------------------------------------------------
+2. GRANT OF RIGHTS & PERMITTED USE
+--------------------------------------------------------------------------------
+Subject to the terms of this License, the Authors hereby grant You a worldwide,
+royalty-free, non-exclusive, revocable license to:
+(a) Inspect, study, and analyze the technical methodologies demonstrated in
+    the Work for academic, educational, and security research purposes;
+(b) Execute and test the Work within isolated sandbox or virtualized
+    environments to verify offline interoperability behavior;
+(c) Redistribute verbatim copies of the Work, provided that this License file
+    and all technical disclaimers remain intact and unaltered.
+
+--------------------------------------------------------------------------------
+3. KNOWN LIMITATIONS & EXPERIMENTAL STATUS
+--------------------------------------------------------------------------------
+3.1. Partial Verification: Licensee expressly acknowledges that the Work has
+     NOT undergone comprehensive regression testing across all processor
+     architectures, debugging backends, or third-party extensions.
+3.2. Non-Functional Cloud Components: Online synchronization features and
+     remote metadata services (including Lumina) are explicitly disabled and
+     WILL NOT FUNCTION in the current revision of the Work. The Authors make
+     no commitment, representation, or obligation to restore cloud
+     functionality in future revisions, though experimental support may be
+     investigated at the Authors' sole discretion.
+
+--------------------------------------------------------------------------------
+4. STRICT PROHIBITION ON COMMERCIAL EXPLOITATION
+--------------------------------------------------------------------------------
+This Work is intended solely for non-commercial research and educational
+evaluation. You are strictly prohibited from utilizing the Work, or any
+derivative thereof, for commercial auditing, corporate production workflows,
+paid consulting, or any revenue-generating activity.
+
+--------------------------------------------------------------------------------
+5. DISCLAIMER OF WARRANTY ("AS IS")
+--------------------------------------------------------------------------------
+THE WORK IS PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS, WITHOUT WARRANTY
+OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, STABILITY, ACCURACY, AND
+NON-INFRINGEMENT. THE ENTIRE RISK AS TO THE QUALITY, SAFETY, AND PERFORMANCE
+OF THE WORK RESTS SOLELY WITH YOU. SHOULD THE WORK PROVE DEFECTIVE OR CAUSE
+SYSTEM INSTABILITY, YOU ASSUME THE FULL COST OF ALL NECESSARY SERVICING,
+REPAIR, OR DATA RECOVERY.
+
+--------------------------------------------------------------------------------
+6. LIMITATION OF LIABILITY, NO-SUIT STATEMENT & INDEMNIFICATION
+--------------------------------------------------------------------------------
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, LOSS OF DATA, CORRUPTED DATABASE FILES,
+SYSTEM CRASHES, OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT, ARISING IN ANY WAY
+OUT OF THE USE OF OR INABILITY TO USE THIS WORK, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
+
+Statement Regarding Legal Claims: The Authors publish this material solely for
+technical and educational discussion and do not intend commercial harm. Any
+third parties or rights holders are requested to resolve any technical or
+content concerns directly and amicably rather than pursuing legal action or
+lawsuits against the Authors over these research materials.
+
+Licensee agrees to indemnify, defend, and hold harmless the Authors from any
+claims, liabilities, or disputes arising out of Licensee's misuse of the Work
+or violation of applicable local laws.
+
+--------------------------------------------------------------------------------
+7. INTEROPERABILITY & GOOD-FAITH RESEARCH NOTICE
+--------------------------------------------------------------------------------
+This Work represents independent reverse-engineering research conducted in
+good faith to study software protection mechanisms and offline execution
+behavior. No proprietary source code belonging to third-party vendors is
+claimed by the Authors. Any automated or third-party administrative notices
+directed at this repository shall be construed in light of established fair-use
+and interoperability research protections.
+
+--------------------------------------------------------------------------------
+8. SEVERABILITY
+--------------------------------------------------------------------------------
+If any provision of this License is held to be invalid or unenforceable under
+applicable law, such provision shall be reformed only to the extent necessary
+to make it enforceable, and the remaining provisions of this License shall
+continue in full force and effect.
+
+================================================================================
+END OF LICENSE TERMS
+================================================================================
